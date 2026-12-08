@@ -10,8 +10,8 @@ are present.
 ## Privacy
 
 At this scaffold stage the app declares no Android permissions and contains no
-telephony, advertising, or analytics code. It does not read IMEI/MEID, Android
-ID, hardware serial, MAC address, or OAID.
+telephony, advertising, or analytics code. It does not read device identifiers,
+phone state, or advertising IDs.
 
 ## Build
 
